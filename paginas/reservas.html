@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reservas – El Centollo</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <style>
+    .reservas-form {
+      background: #fff;
+      padding: 24px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+    .reservas-form .form-group {
+      margin-bottom: 18px;
+    }
+    .reservas-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+      color: #333;
+      font-weight: bold;
+    }
+    .reservas-form input,
+    .reservas-form select,
+    .reservas-form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      background: #f9f9f9;
+      color: #222;
+      box-sizing: border-box;
+    }
+    .reservas-form textarea {
+      min-height: 80px;
+    }
+    .btn-reservar {
+      width: 100%;
+      padding: 12px;
+      background: #1a1a1a; /* igual que tu footer/nav */
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-reservar:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <img src="../img/Logo.png" alt="El Centollo" class="site-logo"/>
+</header>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="../index.html">Inicio</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="ubicacion.html">Ubicación</a></li>
+    <li><a href="reservas.html" class="active">Reservas</a></li>
+    <li><a href="creditos.html">Créditos</a></li>
+  </ul>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="reservas-page">
+  <h2>Reserva tu Mesa</h2>
+  <p class="reservas-intro">
+    Completa el formulario con tus datos y nos pondremos en contacto contigo para confirmar tu reserva.
+    Recomendamos reservar con al menos 24 horas de anticipación. Para grupos de más de 8 personas,
+    comunícate directamente al Tel: (57) 316 690 0508.
+  </p>
+
+  <div class="reservas-form-box">
+    <form class="reservas-form" action="#" method="post">
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="telefono">Teléfono</label>
+        <input type="text" id="telefono" name="telefono" required />
+      </div>
+
+      <div class="form-group">
+        <label for="fecha">Fecha de reserva</label>
+        <input type="date" id="fecha" name="fecha" required />
+      </div>
+
+      <div class="form-group">
+        <label for="hora">Hora deseada</label>
+        <input type="time" id="hora" name="hora" required />
+      </div>
+
+      <div class="form-group">
+        <label for="personas">Número de personas</label>
+        <select id="personas" name="personas" required>
+          <option value="">Selecciona</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+          <option>9</option><option>10</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="ocasion">Tipo de ocasión</label>
+        <select id="ocasion" name="ocasion">
+          <option value="">Selecciona</option>
+          <option>Cena familiar</option>
+          <option>Evento especial</option>
+          <option>Negocios</option>
+          <option>Otra</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="comentarios">Observaciones / solicitudes especiales</label>
+        <textarea id="comentarios" name="comentarios"></textarea>
+      </div>
+
+      <button type="submit" class="btn-reservar">Reservar</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-icons-row">
+    <div class="footer-icon-item">
+      <h4>Más de 100 años</h4>
+      <p>Desde 1911 trabajando con el mejor producto del mar</p>
+    </div>
+    <div class="footer-icon-item">
+      <h4>El producto más fresco</h4>
+      <p>Pescados y mariscos directos de la lonja</p>
+    </div>
+    <div class="footer-icon-item">
+      <h4>Ahumados artesanales</h4>
+      <p>Descubre nuestros procesos de ahumado</p>
+    </div>
+    <div class="footer-icon-item">
+      <h4>La Tienda</h4>
+      <p>También te servimos en nuestra tienda física</p>
+    </div>
+    <div class="footer-icon-item">
+      <h4>Seleccionamos por ti</h4>
+      <p>Despreocúpate y disfruta del mejor género del mar</p>
+    </div>
+  </div>
+  <div class="footer-bottom-bar">
+    <div class="footer-contact-info">
+      <span><span class="fc-icon">📍</span> Carrera 1 #93-50 Chicó Alto, Bogotá</span>
+      <span><span class="fc-icon">📞</span> Tel: (57) 316 690 0508</span>
+      <span><span class="fc-icon">✉️</span> servicioalcliente@elcentollo.com.co</span>
+    </div>
+    <div class="footer-socials">
+      <a href="#" class="soc-fb">f</a>
+      <a href="#" class="soc-tw">t</a>
+      <a href="#" class="soc-wa">w</a>
+      <a href="#" class="soc-tg">tg</a>
+      <a href="#" class="soc-sh">&#8679;</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
